@@ -1,0 +1,1 @@
+.photo { position:relative; height:clamp(280px,48vw,540px); background:url("photo.jpg") center 60%/cover no-repeat; }
